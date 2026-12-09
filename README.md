@@ -20,7 +20,7 @@ Implementation using Python code
 Testing the server and client 
 
 ## PROGRAM:
-Server Side:
+**server**
 ```
 import socket
 
@@ -40,8 +40,10 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
             if not data:
                 break
             conn.sendall(data)
+
 ```
-Client Side:
+**client**
+
 ```
 import socket
 
@@ -52,21 +54,25 @@ PORT = 65432  # The port used by the server
 
 with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
     s.connect((HOST, PORT))
-    s.sendall(b"Hello, world")
+    s.sendall(b"Ramya G 28.01.2026")
     data = s.recv(1024)
 
 
 print(f"Received {data!r}")
+
 ```
 
+
 ## OUTPUT:
-Server Output:
 
-![Screenshot from 2023-08-31 16-20-31](https://github.com/NAVEENKUMAR4325/Echoserver/assets/119479566/b344637c-edf8-4538-b201-8762926b4170)
+**server**
+<img width="707" height="768" alt="Screenshot 2026-01-28 092228" src="https://github.com/user-attachments/assets/862f2c19-921d-422b-8479-b62f58ff1dc9" />
 
-Client Output:
 
-![Screenshot from 2023-08-31 16-20-21](https://github.com/NAVEENKUMAR4325/Echoserver/assets/119479566/3a51c91b-09de-4372-994d-53261cf632c1)
+
+**client**
+<img width="752" height="717" alt="Screenshot 2026-01-28 092245" src="https://github.com/user-attachments/assets/acb3fd65-16b3-49d7-8f8f-52cf726a5687" />
+
 
 
 ## RESULT:
